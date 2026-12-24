@@ -1,5 +1,6 @@
 package com.ifrah.incident_triage;
 
+
 import java.util.List;
 
 import org.springframework.http.HttpStatus;
@@ -17,9 +18,11 @@ import org.springframework.web.bind.annotation.RestController;
 public class IncidentController {
 
     private final IncidentService service;
+    private final GeminiService gemini;
 
-    public IncidentController(IncidentService service) {
+    public IncidentController(IncidentService service, GeminiService gemini) {
         this.service = service;
+        this.gemini = gemini;
     }
 
     @PostMapping
@@ -42,8 +45,14 @@ public class IncidentController {
     public Incident update(@PathVariable Long id, @RequestBody Incident changes) {
         return service.update(id, changes);
     }
+
     @GetMapping("/{id}/similar")
     public List<Incident> findSimilar(@PathVariable Long id) {
         return service.findSimilar(id);
+    }
+
+    @GetMapping("/{id}/suggest")
+    public String suggest(@PathVariable Long id) {
+        return gemini.suggest(id);
     }
 }
