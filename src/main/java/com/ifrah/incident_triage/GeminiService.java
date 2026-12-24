@@ -33,8 +33,11 @@ public class GeminiService {
         Incident incident = incidents.findById(id);
 
         StringBuilder prompt = new StringBuilder(
-                "Suggest a priority (P1 to P4), likely cause and next steps. "
-                + "Keep it short and say if you are unsure.\n\nNew incident: "
+        		"Suggest a priority, likely cause and next steps. "
+        				+ "P1: everyone is blocked. P2: major partial problem. "
+        				+ "P3: minor problem. P4: no real user impact yet. "
+        				+ "Start with 'Priority: P1', P2, P3 or P4. "
+        				+ "Keep it short and say if you are unsure."
                 + incident.getTitle() + ". " + incident.getDescription());
 
         for (Incident old : incidents.findSimilar(id)) {
