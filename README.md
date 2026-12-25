@@ -2,9 +2,9 @@
 
 Triaging an incident often means searching old tickets for a similar problem. This app finds similar resolved incidents and asks the Gemini API to suggest a priority, likely cause and next steps. A person makes the final decision.
 
-![App screenshot](docs/screenshot 1.png)
+![AI suggestion](docs/ss1.png)
 
-![Second app screenshot](docs/screenshot 2.png)
+![Priority and resolution](docs/ss2.png)
 ## Features
 
 - Log incidents, set priority and record resolutions
