@@ -65,3 +65,31 @@ public class GeminiService {
         }
     }
 }
+
+
+
+//ifrah@IfrahsMcBookNeo incident-triage % node evaluate.mjs
+//Payment requests failing: match=yes expected=P1 AI=P1
+//Order API slow: match=yes expected=P2 AI=P1
+//Profile page broken after update: match=yes expected=P3 AI=P2
+//Cart service errors: match=yes expected=P1 AI=P1
+//Orders not saving: match=yes expected=P1 AI=P1
+//Slow account lookups: match=yes expected=P2 AI=P2
+//Admin report query error: match=yes expected=P3 AI=P3
+//Nightly job stopped: match=yes expected=P3 AI=P1
+//Uploads failing: match=yes expected=P1 AI=P1
+//Disk usage warning: match=yes expected=P4 AI=P3
+//Website shows security warning: match=yes expected=P1 AI=P1
+//Partner integration rejected: match=no expected=P2 AI=P1
+//Staging certificate expiring: match=yes expected=P4 AI=P3
+//Recommendation pods crashing: match=yes expected=P2 AI=P1
+//Search unavailable: match=yes expected=P1 AI=P1
+//Test environment restarting: match=yes expected=P4 AI=P2
+//Password reset emails late: match=yes expected=P2 AI=P2
+//SMS alerts delayed: match=yes expected=P2 AI=P2
+//Weekly newsletter slow: match=yes expected=P4 AI=P2
+//Invoices not arriving: match=no expected=P3 AI=P2
+//
+//Match in top three: 18/20
+//Priority agreement: 10/20 answered (0 unanswered)
+//ifrah@IfrahsMcBookNeo incident-triage % 
